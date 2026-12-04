@@ -1,0 +1,148 @@
+{
+  "id": "reacher-eliminate-the-duncans",
+  "title": "Reacher: Eliminate the Duncans",
+  "baseColor": "#12372F",
+  "titleTint": "#FFE36E",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "The Town They Owned",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Reacher knew the town was afraid before anyone told him.",
+            "People lowered their voices when certain names came up.",
+            "Worse than that."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The Duncans were a family, but they ran the town like a private kingdom.",
+            "They had money, muscle, and a long memory for anyone who crossed them.",
+            "Most people had learned to keep their heads down.",
+            "Reacher was bad at that.",
+            "That was answer enough."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The Duncans had built their power on fear.",
+            "Fear works well on people with homes, jobs, families, and something to lose.",
+            "Reacher was about to repossess it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "The First Warning",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The first warning came in a parking lot.",
+            "Three men stepped out where Reacher could see them.",
+            "He liked when problems arranged themselves."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The biggest man did the talking.",
+            "He told Reacher he was in the wrong town.",
+            "He said the Duncans did not like strangers asking questions.",
+            "He said Reacher should move on while he still could.",
+            "Decided to make one of his own."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "When it was done, the lot was quiet again.",
+            "One man sat against the truck, trying to remember how breathing worked.",
+            "\"And tell them I did not like it.\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "The House at the Center",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The Duncan house sat back from the road.",
+            "It looked strong from a distance.",
+            "It was a fort with curtains."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The men on the porch saw him before he reached the steps.",
+            "Reacher did not hide.",
+            "He wanted them watching him.",
+            "One man raised a hand and told him to stop.",
+            "He should have stayed inside."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The porch was clear.",
+            "Reacher stood in the yellow light and listened to the house.",
+            "Reacher entered anyway."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "The Family Falls",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The Duncans expected begging.",
+            "They expected deals, threats, and shaking voices.",
+            "Every man there knew the night had turned."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The fight came in pieces.",
+            "One man rushed from the left and went down.",
+            "Another tried to circle behind him and found out Reacher had already counted him.",
+            "Two more came together, which only helped Reacher finish them closer to the same spot.",
+            "The room had fewer problems."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "When it was over, the Duncans were finished.",
+            "Not just beaten.",
+            "It belonged to the people who had survived them."
+          ]
+        }
+      ]
+    }
+  ]
+}

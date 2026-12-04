@@ -1,0 +1,121 @@
+{
+  "id": "an-old-timer-saves-the-day",
+  "title": "An Old Timer Saves the Day",
+  "baseColor": "#123D2A",
+  "titleTint": "#C7FFD8",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "The Trouble at the Store",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The old timer saw the trouble before most people did.",
+            "He was standing near the front of the store with a loaf of bread in one hand.",
+            "But his eyes were awake, and the young man at the counter was getting louder."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The clerk was a small woman with tired eyes.",
+            "She had probably been on her feet all morning, smiling at people who barely looked at her.",
+            "Now a young man leaned over the counter, angry about something that did not deserve anger.",
+            "His voice filled the little store.",
+            "Then he set the bread down."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "A Calm Voice",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The old timer did not rush in shouting.",
+            "He walked over like a man who had already decided what was right.",
+            "That was his next mistake."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The young man looked him up and down and saw age.",
+            "Gray hair.",
+            "Worn hands.",
+            "A face lined by years, work, and weather.",
+            "\"Not at her.\" The store grew quiet, and the clerk stepped back."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "The Line Holds",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The young man tried to laugh.",
+            "It did not work very well.",
+            "Now the whole room was watching."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The young man took one step forward, trying to win back the room.",
+            "The old timer did not move away.",
+            "He only lowered his voice.",
+            "\"Do not make this worse.\" That sentence landed harder than shouting would have.",
+            "the line of men had held, and nobody had been hurt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Still Useful",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The clerk stood behind the counter with one hand on her chest.",
+            "\"Thank you,\" she said.",
+            "That mattered."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Outside, the old timer picked up his bread again and walked toward the door.",
+            "His knees hurt a little.",
+            "His hands were not as strong as they used to be.",
+            "He knew all that.",
+            "But he had done enough."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "That evening, he sat in his chair and thought about the store.",
+            "He did not feel like a hero.",
+            "Just to be faithful today."
+          ]
+        }
+      ]
+    }
+  ]
+}

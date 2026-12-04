@@ -1,0 +1,148 @@
+{
+  "id": "true-heroes-carlos-hathcock",
+  "title": "Carlos Hathcock",
+  "baseColor": "#18243D",
+  "titleTint": "#BFD7FF",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "The White Feather",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Carlos Hathcock was known by the white feather in his hat.",
+            "That was not because he wanted attention.",
+            "And he was very good at it."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Hathcock did not fight like men in movies fight.",
+            "He did not rush into rooms or shout over the noise.",
+            "His work was slower, colder, and harder on the nerves.",
+            "He waited.",
+            "He watched the jungle until the jungle gave something away."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Other Marines knew what he meant to them.",
+            "A good sniper could stop an attack before it reached the line of men.",
+            "Men lived because he stayed patient."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Into the Grass",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Some missions were almost too dangerous to believe.",
+            "Hathcock once had to move across open ground toward a place guarded by the enemy soldiers.",
+            "He had to crawl, not for minutes, but for a very long time."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "He moved through grass and dirt, inch by inch.",
+            "The sun pressed down on him.",
+            "Bugs crawled over his skin.",
+            "Every muscle wanted to hurry, but hurry would get him seen.",
+            "Death stands close enough to breathe on him."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "At last, he reached the place he needed.",
+            "He watched.",
+            "The mission was finished, but the danger was not."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "The Enemy Sniper",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "the enemy soldiers sent a sniper to find Hathcock.",
+            "That man was dangerous too.",
+            "It was a hunt, and both men knew it."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Hathcock moved through the jungle knowing another rifle might already be watching him.",
+            "That changes the way a man breathes.",
+            "It changes the way every leaf looks.",
+            "A branch moves.",
+            "Hathcock found him first."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The shot was clean, and the threat ended.",
+            "For other Marines, that meant the jungle was a little safer.",
+            "It only meant his men had a better chance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "The Men He Protected",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Hathcock's work was lonely, but it was not selfish.",
+            "He was out there for the men behind him.",
+            "That was enough."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "There were days when heat and fear pressed hard.",
+            "Days when the jungle seemed to watch back.",
+            "Days when a man had to decide whether he had keep serving after his body and mind were worn thin.",
+            "Hathcock kept serving.",
+            "Hathcock understood that, so he stayed steady."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Carlos Hathcock became a legend, but the better word is faithful.",
+            "Faithful to his men.",
+            "Watching so others could live."
+          ]
+        }
+      ]
+    }
+  ]
+}

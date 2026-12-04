@@ -1,0 +1,163 @@
+/* Fixed 800 × 1280 portrait canvas; dimensions scale together. */
+.helper-right-now .helper-paper {
+  padding-bottom: 40px;
+}
+.helper-right-now .helper-context-title {
+  font-size: 48px;
+  line-height: 1.15;
+  text-align: center;
+}
+.helper-right-now:not(.helper-night) .helper-message {
+  padding: 30px 0 22px;
+  gap: 18px;
+}
+.helper-right-now:not(.helper-night) .helper-message p {
+  font-size: 48px;
+  line-height: 1.2;
+}
+.helper-right-now .helper-message p:first-child {
+  line-height: 1.25;
+}
+.helper-right-now .helper-key-time {
+  font-size: 1.9em;
+}
+.helper-right-now .helper-meal-dial {
+  margin-bottom: 0;
+  padding-top: 12px;
+  justify-content: center;
+}
+.helper-right-now .helper-meal-dial-face {
+  width: 590px;
+  height: 590px;
+  border-width: 18px;
+}
+.helper-right-now .helper-meal-dial-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 0 12px;
+}
+.helper-right-now .helper-meal-dial-number {
+  transform: none;
+  font-size: 250px;
+}
+.helper-right-now .helper-meal-dial-detail {
+  margin-top: 0;
+  font-size: 64px;
+}
+.helper-right-now .helper-meal-dial-target {
+  margin-top: 30px;
+  font-size: 54px;
+  line-height: 1.12;
+}
+.helper-right-now .helper-meal-dial-message {
+  margin-top: 18px;
+  font-size: 44px;
+  line-height: 1.15;
+}
+.helper-right-now .helper-meal-dial-serving .helper-meal-dial-number {
+  font-size: 132px;
+  letter-spacing: -4px;
+}
+
+/* Full-screen scenery stays behind the cues and never handles input. */
+.helper-right-now .helper-paper {
+  background: linear-gradient(rgba(255,255,255,.08), rgba(255,255,255,.08)),
+    url('../assets/scenes/passive-sunny-day-v2.png') center / cover no-repeat;
+}
+.helper-right-now .helper-meal-dial-face {
+  background: conic-gradient(
+    from 0deg,
+    rgba(255,255,255,.82) 0 calc(100% - var(--helper-dial-progress)),
+    var(--helper-dial-fill) calc(100% - var(--helper-dial-progress)) 100%
+  );
+}
+.helper-right-now.helper-night {
+  --helper-ink: #f6f7ff;
+  --helper-active-dial-color: #b9d6ff;
+}
+.helper-right-now.helper-night .helper-paper {
+  /* Give the bedtime reassurance 50px more breathing room at the bottom. */
+  padding-bottom: 90px;
+  background: linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.12)),
+    url('../assets/scenes/passive-moonlit-night-v2.png') center / cover no-repeat #000;
+  color: #f6f7ff;
+}
+.helper-right-now.helper-night .helper-context-band {
+  background: #142238;
+  box-shadow: 0 4px 14px rgba(0,0,0,.45);
+}
+.helper-right-now.helper-night .helper-context-band::after {
+  background: #142238;
+}
+.helper-right-now.helper-night .helper-key-next {
+  color: #fff;
+}
+.helper-right-now.helper-night .helper-key-calm {
+  color: #b6edc0;
+}
+.helper-right-now.helper-night .helper-key-place {
+  color: #b6edc0;
+}
+.helper-right-now.helper-night .helper-stop-sign {
+  flex: 0 0 690px;
+  height: 690px;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 24px;
+  /* Lower the complete sign/STOP group without pushing the text down. */
+  transform: translateY(50px);
+}
+.helper-right-now.helper-night .helper-stop-sign img {
+  width: 580px;
+  height: 580px;
+  flex: 0 0 580px;
+  filter: drop-shadow(0 5px 16px rgba(0,0,0,.8));
+}
+.helper-right-now.helper-night .helper-message {
+  padding: 24px 0 0;
+  gap: 18px;
+  justify-content: flex-end;
+  text-align: center;
+}
+.helper-right-now.helper-night .helper-message p {
+  font-size: 46px;
+  line-height: 1.16;
+  text-shadow: 0 2px 8px #000;
+}
+
+.helper-right-now.helper-night .helper-stop-word {
+  color: #fff;
+  font-family: var(--font-main);
+  font-size: 104px;
+  line-height: 1;
+  letter-spacing: 8px;
+  text-shadow: 0 2px 10px #000;
+}
+.helper-right-now.helper-night .helper-key-time {
+  font-size: 1.5em;
+}
+
+/* Center the daytime information groups without changing their layout space. */
+.helper-right-now:not(.helper-night) .helper-message {
+  transform: translateY(25px);
+}
+.helper-right-now:not(.helper-night) .helper-meal-dial {
+  transform: translateY(-20px);
+}
+.helper-right-now .helper-context-band {
+  flex: 0 0 114px;
+  width: 800px;
+  margin: -58px -54px 0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.helper-right-now .helper-context-title {
+  width: 100%;
+  white-space: nowrap;
+  letter-spacing: .5px;
+  line-height: 1.1;
+}

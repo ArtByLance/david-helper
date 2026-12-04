@@ -1,0 +1,148 @@
+{
+  "id": "reacher-brother-in-arms",
+  "title": "Reacher: Brother in Arms",
+  "baseColor": "#12372F",
+  "titleTint": "#FFE36E",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "The Old Unit",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Reacher heard the name and stopped moving.",
+            "It was not a name most people knew.",
+            "Reacher did not walk away."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "He had been out of the Army for years.",
+            "The Army had not left him.",
+            "Some habits stayed in the bones.",
+            "You watched exits.",
+            "That was the wrong way to handle Reacher."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The old unit meant something to him.",
+            "Not sentiment.",
+            "He had a name, a bad feeling, and a direction to walk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Men With Something to Hide",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The first men came to warn him.",
+            "They did not say it that way.",
+            "Then he kept asking."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "They met him in a room that smelled like old coffee and bad choices.",
+            "Two men sat across from him.",
+            "One talked.",
+            "One watched.",
+            "Reacher looked at him and said, \"It is now.\"."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "They had hoped to scare him off with words.",
+            "That failed.",
+            "The meeting was over."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "The Fight Starts",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "They came for him after dark.",
+            "That made sense.",
+            "Then he stopped."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The first man came in loud.",
+            "Reacher let him get close enough to make the mistake complete, then one move dropped him.",
+            "The second man rushed from the left.",
+            "Reacher turned, stepped inside the swing, and put him down beside the first.",
+            "He was still coming."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The parking lot went quiet.",
+            "Reacher checked the men, not because he cared for them.",
+            "Reacher did not know yet, but the people hiding him knew Reacher was close."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "No Man Left Behind",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Reacher found the place near the edge of town.",
+            "It looked ordinary from the outside.",
+            "Reacher kept walking."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The first guard told him to stop.",
+            "Reacher did not stop.",
+            "The second guard reached for him, and Reacher handled him first.",
+            "The first guard lasted longer.",
+            "\"We are leaving.\"."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "More men came before they reached the door.",
+            "That was expected.",
+            "Just one man going back for another."
+          ]
+        }
+      ]
+    }
+  ]
+}

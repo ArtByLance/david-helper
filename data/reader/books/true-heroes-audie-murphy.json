@@ -1,0 +1,187 @@
+{
+  "id": "true-heroes-audie-murphy",
+  "title": "Audie Murphy",
+  "baseColor": "#18243D",
+  "titleTint": "#BFD7FF",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Too Small to Join",
+      "image": "./assets/media/books/true-heroes-audie-murphy/true-heroes-audie-murphy-chapter-5.jpg",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Audie Murphy was a small young man from Texas.",
+            "He was about 5 feet 5 inches tall.",
+            "He weighed about 110 pounds."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Audie wanted to be a soldier.",
+            "The Marines said no.",
+            "The paratroopers said no.",
+            "Audie looked too small and too light.",
+            "Audie did not quit."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Audie kept trying.",
+            "At last, the Army let Audie join.",
+            "The small young man would become a very brave soldier."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "The Young Soldier",
+      "image": "./assets/media/books/true-heroes-audie-murphy/true-heroes-audie-murphy-chapter-1.jpg",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Audie did not look strong at first.",
+            "Audie was young, small, and quiet.",
+            "But Audie kept standing when danger came."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Audie came from a poor family in Texas.",
+            "Audie knew hunger.",
+            "Audie knew hard work.",
+            "The Army gave Audie a uniform and a rifle.",
+            "Audie became careful and steady."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Audie saw hard fighting in the war.",
+            "Audie lost friends.",
+            "Audie learned that courage means doing the right thing while afraid."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "The Attack",
+      "image": "./assets/media/books/true-heroes-audie-murphy/true-heroes-audie-murphy-chapter-2.jpg",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Enemy soldiers came toward Audie and his men.",
+            "Tanks came behind them.",
+            "The American line was tired and thin."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Audie sent his men back to safer ground.",
+            "Audie stayed behind.",
+            "Someone had to slow the enemy soldiers.",
+            "Audie used the radio to call for help.",
+            "His voice stayed calm."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Then Audie saw a burning tank destroyer.",
+            "The machine gun still worked.",
+            "Audie climbed on top and got ready to fight."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Holding the Line",
+      "image": "./assets/media/books/true-heroes-audie-murphy/true-heroes-audie-murphy-chapter-3.jpg",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "Audie stood on the burning machine.",
+            "Enemy fire came from many sides.",
+            "Audie fired the machine gun and held the line."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Smoke hurt Audie's eyes.",
+            "Heat rose under his boots.",
+            "Bullets hit the metal near him.",
+            "Audie kept firing.",
+            "His men got time to get safe."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The attack slowed.",
+            "The enemy soldiers stopped moving forward.",
+            "Audie had helped save his men."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "He Comes Back",
+      "image": "./assets/media/books/true-heroes-audie-murphy/true-heroes-audie-murphy-chapter-4.jpg",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The gun ran out.",
+            "Audie climbed down from the burning machine.",
+            "Audie walked back through the smoke."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Audie did not ask for praise.",
+            "Audie still had work to do.",
+            "Audie joined his men again.",
+            "The small soldier had done a very brave thing."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Audie Murphy became one of America's great heroes.",
+            "The medals came later.",
+            "That day, Audie stayed when his men needed him."
+          ]
+        }
+      ]
+    }
+  ]
+}

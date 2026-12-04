@@ -1,0 +1,330 @@
+:root {
+  --reader-paper: #edf0df;
+  --reader-paper-warm: #f4edcf;
+  --reader-ink: #3b2718;
+  --reader-muted: rgba(59, 39, 24, 0.54);
+}
+
+.reader-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 0 24px;
+  background:
+    radial-gradient(
+      circle at 48% 4%,
+      rgba(255, 255, 245, 0.62),
+      transparent 38%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(81, 61, 36, 0.08),
+      transparent 10%,
+      transparent 90%,
+      rgba(81, 61, 36, 0.09)
+    ),
+    linear-gradient(
+      180deg,
+      var(--reader-paper) 0%,
+      var(--reader-paper-warm) 100%
+    );
+  color: var(--reader-ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+    "Times New Roman", serif;
+  touch-action: none;
+  user-select: none;
+}
+
+.reader-page-viewport {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.reader-page-track {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  touch-action: none;
+  will-change: transform;
+}
+
+.reader-page {
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  min-width: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 44px 64px 20px;
+  border-right: 2px solid rgba(86, 67, 45, 0.2);
+  border-left: 2px solid rgba(255, 255, 255, 0.38);
+  box-shadow:
+    inset 1px 0 0 rgba(86, 67, 45, 0.14),
+    inset -1px 0 0 rgba(86, 67, 45, 0.18);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(74, 54, 33, 0.08),
+      transparent 18px,
+      transparent calc(100% - 18px),
+      rgba(74, 54, 33, 0.1)
+    );
+}
+
+.reader-title {
+  min-height: 34px;
+  color: rgba(59, 39, 24, 0.5);
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.reader-exit {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  z-index: 8;
+  min-width: 104px;
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 18px;
+  border: 3px solid #b42318;
+  border-radius: 8px;
+  background: #fff8f0;
+  color: #a61b16;
+  box-shadow:
+    0 5px 0 rgba(112, 24, 18, 0.28),
+    0 9px 16px rgba(59, 39, 24, 0.2);
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.reader-exit::before {
+  content: "↩";
+  font-size: 22px;
+  line-height: 1;
+}
+
+.reader-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 14px 0 18px;
+}
+
+.reader-text {
+  width: 100%;
+  margin: 0;
+  color: var(--reader-ink);
+  font-size: 38px;
+  line-height: 1.22;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-align: left;
+  hyphens: none;
+}
+
+.reader-text p {
+  margin: 0 0 28px;
+}
+
+.reader-text p:last-child {
+  margin-bottom: 0;
+}
+
+.reader-footer {
+  min-height: 28px;
+  color: var(--reader-muted);
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.title-page {
+  justify-content: center;
+  text-align: center;
+}
+
+.title-cover {
+  width: 430px;
+  height: 645px;
+  margin: 8px auto 48px;
+  border-radius: 5px;
+  object-fit: cover;
+  box-shadow:
+    0 24px 38px rgba(38, 24, 14, 0.28),
+    0 0 0 1px rgba(56, 35, 20, 0.18);
+}
+
+.title-heading {
+  max-width: 660px;
+  margin: 18px auto 28px;
+  color: #3f2616;
+  font-size: 70px;
+  line-height: 1;
+  font-weight: 850;
+}
+
+.chapter-screen {
+  padding: 34px 54px 20px;
+}
+
+.chapter-image {
+  width: 100%;
+  height: 575px;
+  display: block;
+  border-radius: 0 0 8px 8px;
+  object-fit: cover;
+  object-position: center;
+  box-shadow:
+    0 14px 24px rgba(48, 31, 18, 0.18),
+    0 0 0 1px rgba(54, 36, 21, 0.16);
+}
+
+.chapter-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 14px 28px 0;
+}
+
+.chapter-number {
+  color: rgba(59, 39, 24, 0.54);
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.chapter-name {
+  margin: 10px 0 22px;
+  color: #412717;
+  font-size: 48px;
+  line-height: 1.02;
+  font-weight: 850;
+  text-align: center;
+}
+
+.chapter-text {
+  color: var(--reader-ink);
+  font-size: 33px;
+  line-height: 1.22;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-align: left;
+  hyphens: none;
+}
+
+.chapter-text p {
+  margin: 0 0 20px;
+}
+
+.chapter-text p:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-end-screen {
+  padding: 44px 58px 20px;
+}
+
+.chapter-end-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 0 18px;
+}
+
+.chapter-end-image {
+  width: 286px;
+  height: 286px;
+  align-self: center;
+  margin-top: -12px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  box-shadow:
+    0 18px 28px rgba(55, 34, 18, 0.2),
+    0 0 0 8px rgba(255, 250, 231, 0.4),
+    0 0 0 10px rgba(67, 44, 25, 0.12);
+}
+
+.reader-controls {
+  position: relative;
+  z-index: 6;
+  min-height: 116px;
+  display: grid;
+  grid-template-columns: 150px 1fr 240px;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 34px 0;
+  font-family: Arial, sans-serif;
+}
+
+.reader-gesture-surface {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 84px;
+  bottom: 128px;
+  z-index: 3;
+  touch-action: none;
+  cursor: pointer;
+  background: transparent;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+.reader-gesture-surface:active,
+.reader-gesture-surface:focus,
+.reader-gesture-surface:focus-visible {
+  background: transparent;
+  outline: none;
+}
+
+.reader-control {
+  min-height: 84px;
+  border-radius: 8px;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 950;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.reader-control-prev {
+  background: #e7e2d8;
+  color: rgba(59, 39, 24, 0.74);
+}
+
+.reader-control-next {
+  background: #236ad6;
+  color: #fff;
+  box-shadow: 0 9px 0 rgba(23, 58, 118, 0.34);
+}
+
+.reader-control:disabled {
+  opacity: 0.32;
+}

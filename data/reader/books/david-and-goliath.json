@@ -1,0 +1,148 @@
+{
+  "id": "david-and-goliath",
+  "title": "David and Goliath",
+  "baseColor": "#5A4216",
+  "titleTint": "#FFCF70",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "The Giant Shouts",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "The giant came out every day and shouted.",
+            "His name was Goliath.",
+            "Israel heard him, and Israel was afraid."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The armies stood on opposite hills with the valley between them.",
+            "The Philistines had their champion.",
+            "Israel had soldiers, weapons, and a king, but no man wanted to face Goliath.",
+            "The giant knew it.",
+            "Goliath kept talking, and no one answered."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The fear spread through the camp.",
+            "Saul was king, but he did not go.",
+            "Not yet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "David Hears",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "David came carrying food for his brothers.",
+            "He was young, and he looked like a shepherd because he was one.",
+            "He heard defiance against God."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "The soldiers heard a giant.",
+            "David heard an insult against the living God, and that changed everything.",
+            "The men around him talked about Goliath's size, his armor, and his spear.",
+            "David talked about God.",
+            "David spoke like a man who knew God."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "Saul offered David armor, but it did not fit him.",
+            "It belonged to another man's way of fighting, so David took it off.",
+            "Just trust, courage, and a clean shot."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "The Stone Flies",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "David walked into the valley.",
+            "Goliath saw him coming and mocked him.",
+            "He knew what Goliath could see, and he knew what Goliath could not see."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "Goliath came forward with his spear and shield.",
+            "His armor made him look almost impossible to beat.",
+            "His voice was full of contempt.",
+            "David answered with faith.",
+            "The whole valley seemed to hold its breath."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The stone struck Goliath, and the giant stopped.",
+            "Then he fell forward to the ground.",
+            "David ran to him, and the battle turned in a moment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "The Victory Belongs to God",
+      "pages": [
+        {
+          "id": "page-1",
+          "layout": "image-text",
+          "text": [
+            "When Goliath fell, the valley changed.",
+            "Israel saw it.",
+            "God had answered, and courage began to move."
+          ]
+        },
+        {
+          "id": "page-2",
+          "layout": "text",
+          "text": [
+            "David stood where no one else had wanted to stand.",
+            "He had not trusted size, armor, or pride.",
+            "He had trusted God.",
+            "That was the real victory.",
+            "He won because God was with him."
+          ]
+        },
+        {
+          "id": "page-3",
+          "layout": "text-image",
+          "text": [
+            "The story was remembered because the giant fell.",
+            "But the deeper thing was this: David saw the battle rightly.",
+            "And God's people knew the victory belonged to God."
+          ]
+        }
+      ]
+    }
+  ]
+}
