@@ -86,9 +86,12 @@ function buildHelperDeck(now) {
 
 function buildRightNowContext(now) {
   const today = buildScheduleForDate(now);
+  // Bedtime is an approximate cue, never a scheduled deadline.
+  today.events = today.events.filter((event) => !/bed\s*time/i.test(event.label));
   const tomorrowDate = new Date(now);
   tomorrowDate.setDate(tomorrowDate.getDate() + 1);
   const tomorrow = buildScheduleForDate(tomorrowDate);
+  tomorrow.events = tomorrow.events.filter((event) => !/bed\s*time/i.test(event.label));
   const nowMinutes =
     now.getHours() * 60 + now.getMinutes() + now.getSeconds() / 60;
   const settings = getHelperSettings();
@@ -135,6 +138,8 @@ function buildRightNowContext(now) {
   return {
     now,
     nowMinutes,
+    isEvening: nowMinutes >= settings.eveningStart || nowMinutes < settings.quietEnd,
+    bedtimeReference: settings.bedtimeReference,
     nextEvent,
     nextIsTomorrow,
     activeEvent: relevantActiveEvent,
@@ -213,18 +218,21 @@ function buildRightNowCard(context) {
   const dayDone = isDayDone(context) && !context.isNight;
   const dialState = getRightNowDialState(context, event, dayDone);
   const sentences = [
-    `It’s ${formatNaturalClock(context.now)}<br>${getConversationalPeriod(context.now)}.`,
+    `It’s ${formatNaturalClock(context.now)}`,
   ];
   let rightNowDetail = "";
 
-  if (dayDone) {
-    sentences.push("No other activity today;<br>relax and sleep.");
-  } else if (context.isNight) {
-    sentences.push("Everyone is in bed.", "It’s a good time to be in bed.");
-  } else if (context.mealState.firstServingHour) {
+  if (context.mealState.firstServingHour && !context.isNight) {
     sentences.push(
       `They’re serving ${toNaturalLabel(context.mealState.servingMeal.label)} now.`,
     );
+  } else if (context.isEvening && (context.isNight || context.nowMinutes >= context.bedtimeReference - 150)) {
+    const remaining = context.bedtimeReference - context.nowMinutes;
+    sentences.push(context.isNight || remaining <= 30
+      ? "It’s about time for bed."
+      : remaining <= 90
+        ? "Bedtime in<br>about an hour"
+        : "Bedtime in about 2 hours");
   } else if (context.activeEvent) {
     sentences.push(formatActiveEventSentence(event));
     if (!isMeal(event) && event.location) {
@@ -237,12 +245,8 @@ function buildRightNowCard(context) {
         : `in ${formatApproximateDuration(context.remainingMinutes)}`;
       sentences.push(`${toNaturalLabel(event.label)}<br>starts ${timing}.`);
       if (event.location) sentences.push(formatLocationSentence(event));
-      if (context.remainingMinutes > 30) {
-        sentences.push("There’s nothing you need to do<br>right now.");
-      }
+
     }
-  } else {
-    sentences.push("There’s nothing you need to do<br>right now.");
   }
 
   if (!dayDone && shouldShowMealDial(context, event)) {
@@ -251,14 +255,14 @@ function buildRightNowCard(context) {
       (isMeal(event) && !context.mealState.hiddenForDay)
         ? renderHelperMealDial(context)
         : renderNextEventStrip(context);
-  } else if (!dayDone && !context.isNight) {
-    rightNowDetail = renderNextEventStrip(context);
   }
 
   return {
     kind: [
       "right-now",
       context.isNight ? "helper-night" : "",
+      context.isEvening ? "helper-evening" : "",
+      rightNowDetail.includes("helper-meal-dial") ? "helper-has-meal" : "",
       dayDone ? "helper-day-done" : "",
       dialState ? `helper-dial-time-${dialState}` : "",
     ]
@@ -398,6 +402,8 @@ function buildHelpCard(context) {
 function getHelperSettings() {
   const helper = helperData.config.helper ?? {};
   return {
+    eveningStart: parseTimeToMinutes(helper.eveningStart ?? "17:00"),
+    bedtimeReference: parseTimeToMinutes(helper.bedtimeReference ?? "20:00"),
     quietStart: parseTimeToMinutes(helper.quietHours?.start ?? "21:00"),
     quietEnd: parseTimeToMinutes(helper.quietHours?.end ?? "06:00"),
   };
@@ -539,7 +545,9 @@ function getConversationalPeriod(now) {
 
 function formatNaturalClock(now) {
   const hour = now.getHours() % 12 || 12;
-  return `${hour}:${String(now.getMinutes()).padStart(2, "0")}`;
+  const minutes = now.getMinutes();
+  const time = minutes ? `${hour}:${String(minutes).padStart(2, "0")}` : String(hour);
+  return `${time} ${now.getHours() >= 12 ? "pm" : "am"}`;
 }
 
 function formatEventTime(time) {
@@ -592,7 +600,7 @@ function highlightSentence(sentence, allowBreaks = false) {
   return (
     allowBreaks ? safeSentence.replaceAll("&lt;br&gt;", "<br>") : safeSentence
   )
-    .replace(/\b(\d{1,2}:\d{2})\b/g, '<span class="helper-key-time">$1</span>')
+    .replace(/\b(\d{1,2}(?::\d{2})?)(?= (?:am|pm)\b)|\b(\d{1,2}:\d{2})\b/g, '<span class="helper-key-time">$1$2</span>')
     .replace(
       /\b(breakfast|lunch|supper|dinner)\b/gi,
       '<span class="helper-key-next">$1</span>',

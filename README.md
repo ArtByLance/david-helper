@@ -157,3 +157,14 @@ Night edit prompt: preserve black sky and crescent, add clearly visible stars,
 move moon about 50 screen pixels down and left, keep center quiet for cues.
 Night layout: enlarged raised-hand sign and STOP heading above a smaller,
 lower bedtime text block.
+
+### Evening cues
+
+`data/config.json` → `helper.eveningStart` sets the dark scenery transition
+(default `17:00`). `helper.bedtimeReference` is an adjustable approximation
+(default `20:00`), never a displayed deadline. Within about 2½ hours of that
+reference, the cue says “Bedtime in about 2 hours,” then “Bedtime in about an
+hour” within 90 minutes, then “It’s about time for bed” within 30 minutes.
+The overnight stop reminder and minute refresh remain active.
+
+Evening preview: http://localhost:8001/?debugNow=2026-12-14T19:00:00

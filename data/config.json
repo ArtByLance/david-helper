@@ -41,7 +41,9 @@
       "freezer": [
         "Ice cream bars"
       ]
-    }
+    },
+    "eveningStart": "17:00",
+    "bedtimeReference": "20:00"
   },
   "kiosk": {
     "commsMode": "LIVE",

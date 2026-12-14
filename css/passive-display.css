@@ -161,3 +161,39 @@
   letter-spacing: .5px;
   line-height: 1.1;
 }
+
+/* Calm evening scenery starts independently of the overnight safety cue. */
+.helper-right-now.helper-evening {
+  --helper-ink: #f6f7ff;
+  --helper-active-dial-color: #c4dcff;
+}
+.helper-right-now.helper-evening .helper-paper {
+  background: linear-gradient(rgba(8,16,32,.45), rgba(8,16,32,.55)),
+    url('../assets/scenes/passive-moonlit-night-v2.png') center / cover no-repeat #101b2d;
+  color: #f6f7ff;
+}
+.helper-right-now.helper-evening .helper-context-band,
+.helper-right-now.helper-evening .helper-context-band::after {
+  background: #142238;
+}
+.helper-right-now.helper-evening .helper-key-next { color: #fff; }
+.helper-right-now.helper-evening .helper-message {
+  flex: 1 1 auto;
+  justify-content: center;
+  transform: none;
+  gap: 64px;
+  text-align: center;
+}
+.helper-right-now.helper-evening .helper-message p {
+  font-size: 64px;
+  line-height: 1.25;
+  text-shadow: 0 2px 8px #000;
+}
+.helper-right-now.helper-evening .helper-key-time { font-size: 1.6em; }
+.helper-right-now.helper-evening.helper-has-meal .helper-message {
+  flex: 0 0 auto;
+  gap: 20px;
+}
+.helper-right-now.helper-evening.helper-has-meal .helper-message p { font-size: 48px; }
+.helper-right-now.helper-night .helper-message { gap: 18px; }
+.helper-right-now.helper-night .helper-message p { font-size: 46px; }
