@@ -3,7 +3,7 @@ const PERIOD_LABELS = {
   morning: "MORNING",
   noon: "NOON",
   afternoon: "AFTERNOON",
-  evening: "EVENING",
+  evening: "NIGHT",
   night: "NIGHT",
 };
 
@@ -98,7 +98,7 @@ function formatMonth(date) {
 
 function getSkyIcon(date) {
   const hour = date.getHours();
-  return hour >= 18 || hour < 6 ? "moon" : "sun";
+  return hour >= 17 || hour < 6 ? "moon" : "sun";
 }
 
 function renderSkyIcon(icon) {

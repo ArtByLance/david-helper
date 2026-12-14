@@ -1253,7 +1253,7 @@ function getChairDayPart(now) {
   if (minutes < 11 * 60 + 30) return "MORNING";
   if (minutes < 12 * 60 + 30) return "LUNCHTIME";
   if (minutes < 17 * 60) return "AFTERNOON";
-  if (minutes < 21 * 60) return "EVENING";
+  if (minutes < 21 * 60) return "NIGHT";
   return "NIGHT";
 }
 
@@ -1528,7 +1528,7 @@ function getDayPart(now) {
   if (hour < 6 || hour >= 21) return "Bedtime";
   if (hour < 12) return "Morning";
   if (hour < 17) return "Afternoon";
-  return "Evening";
+  return "Night";
 }
 
 // Render the scrollable photographed shelf shell for TODAY, SHOWS, or BOOKS.

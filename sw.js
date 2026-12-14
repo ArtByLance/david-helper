@@ -1,4 +1,4 @@
-const CACHE_VERSION = "davids-shelves-passive-20261214-1";
+const CACHE_VERSION = "davids-shelves-passive-20261214-2";
 const APP_CACHE = `${CACHE_VERSION}-app`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 

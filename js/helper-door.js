@@ -539,7 +539,6 @@ function getConversationalPeriod(now) {
   if (minutes < 11 * 60 + 30) return "in the morning";
   if (minutes < 12 * 60 + 30) return "around lunchtime";
   if (minutes < 17 * 60) return "in the afternoon";
-  if (minutes < 21 * 60) return "in the evening";
   return "at night";
 }
 
